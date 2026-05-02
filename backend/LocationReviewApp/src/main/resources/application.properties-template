@@ -9,8 +9,8 @@ spring.datasource.url=
 # Username for Azure DB
 spring.datasource.username=
 
-# Database password
-spring.datasource.password=
+# Database password — set DB_PASSWORD env var, do not hardcode here
+spring.datasource.password=${DB_PASSWORD}
 
 # Maximum number of DB connections allowed at once
 # Prevents overloading Azure and hitting connection limits
@@ -42,8 +42,8 @@ spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
 # are not exposed to callers (they reveal stack info that attackers can use)
 server.error.include-message=always
 
-# Connection string for Azure Storage account
-azure.storage.connection-string=
+# Connection string for Azure Storage account — set AZURE_STORAGE_CONNECTION_STRING env var, do not hardcode here
+azure.storage.connection-string=${AZURE_STORAGE_CONNECTION_STRING}
 
 # Name of the blob storage container used
 azure.storage.container-name=

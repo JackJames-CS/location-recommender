@@ -13,7 +13,7 @@
 # Option B: Azure PostgreSQL Flexible Server (shared dev DB)
 spring.datasource.url=jdbc:postgresql://locationdb.postgres.database.azure.com:5432/locationdb?sslmode=require
 spring.datasource.username=LocationAdmin
-spring.datasource.password=ASK_JACK_FOR_PASSWORD
+spring.datasource.password=${DB_PASSWORD}
 
 # ---- JPA / Hibernate ----
 spring.jpa.hibernate.ddl-auto=validate
@@ -22,7 +22,7 @@ spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
 server.error.include-message=always
 
 # ---- Azure Blob Storage ----
-azure.storage.connection-string=ASK_JACK_FOR_CONNECTION_STRING
+azure.storage.connection-string=${AZURE_STORAGE_CONNECTION_STRING}
 azure.storage.sas-expiry-days=30
 azure.storage.container-name=profilepics
 
